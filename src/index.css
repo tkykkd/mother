@@ -6,40 +6,43 @@
   --font-handwriting: "Zen Kurenaido", cursive;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 
-  --color-gold-50: #fffafc;
-  --color-gold-100: #f8e9f0;
-  --color-gold-200: #eed3df;
-  --color-gold-300: #ddb5c9;
-  --color-gold-400: #c995b0;
-  --color-gold-500: #b27897;
-  --color-gold-600: #99617e;
-  --color-gold-700: #7f4c67;
-  --color-gold-800: #643a51;
-  --color-gold-900: #4a2a3d;
+  --color-gold-50: #fffdfb;
+  --color-gold-100: #fff0eb;
+  --color-gold-200: #ffd8cc;
+  --color-gold-300: #f5b8a8;
+  --color-gold-400: #e8956a;
+  --color-gold-500: #d97858;
+  --color-gold-600: #c45c4e;
+  --color-gold-700: #a84842;
+  --color-gold-800: #863a38;
+  --color-gold-900: #5c2829;
 }
 
 @layer base {
   body {
-    @apply bg-[#1a141d] text-[#f7f1f6] selection:bg-gold-500/30 selection:text-gold-100;
+    @apply bg-[#fffbf7] text-[#3d3438] selection:bg-amber-200/70 selection:text-stone-900;
     font-feature-settings: "palt";
     background-image:
-      radial-gradient(circle at 18% 22%, rgba(219, 169, 195, 0.12), transparent 40%),
-      radial-gradient(circle at 82% 10%, rgba(188, 146, 206, 0.1), transparent 35%),
-      linear-gradient(180deg, #231a27 0%, #18111d 44%, #130e16 100%);
+      radial-gradient(circle at 12% 18%, rgba(255, 230, 160, 0.55), transparent 42%),
+      radial-gradient(circle at 88% 12%, rgba(255, 192, 203, 0.4), transparent 38%),
+      radial-gradient(circle at 50% 95%, rgba(255, 248, 235, 0.95), transparent 50%),
+      linear-gradient(180deg, #fffdf9 0%, #fff5eb 48%, #ffeee4 100%);
     background-attachment: fixed;
   }
 }
 
 .text-gold-gradient {
-  @apply bg-linear-to-b from-[#ffe6c4] via-gold-200 to-gold-500 bg-clip-text text-transparent;
+  @apply bg-linear-to-br from-[#b84555] via-[#e87850] to-[#e6a82e] bg-clip-text text-transparent;
 }
 
 .gold-border {
-  border-image: linear-gradient(to bottom, #fde68a, #d97706) 1;
+  border-image: linear-gradient(to bottom, #fde68a, #f59e0b) 1;
 }
 
 .luxury-shadow {
-  box-shadow: 0 20px 55px rgba(20, 10, 22, 0.45), 0 0 0 1px rgba(255, 237, 215, 0.08);
+  box-shadow:
+    0 18px 44px rgba(230, 150, 100, 0.14),
+    0 0 0 1px rgba(255, 255, 255, 0.9);
 }
 
 /* Custom scrollbar */
@@ -48,9 +51,9 @@
 }
 
 ::-webkit-scrollbar-track {
-  @apply bg-[#201923];
+  @apply bg-[#fff5eb];
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply bg-[#5b4658] rounded-full hover:bg-gold-700/90 transition-colors;
+  @apply bg-rose-300/80 rounded-full hover:bg-amber-400/90 transition-colors;
 }
